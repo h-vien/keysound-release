@@ -1,6 +1,6 @@
 # Keysound releases
 
-Signed and notarized macOS builds of [Keysound](https://h-vien.github.io/keysound-page/), a menu-bar app
+Signed and notarized macOS builds of Keysound, a menu-bar app
 that plays mechanical keyboard sounds as you type.
 
 **Download:** [latest Keysound.dmg](https://github.com/h-vien/keysound-release/releases/latest/download/Keysound.dmg)
